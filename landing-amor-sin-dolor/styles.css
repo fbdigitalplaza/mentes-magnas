@@ -208,7 +208,7 @@
             max-width: 860px;
             margin: 0 auto;
             border-left: 5px solid var(--dorado);
-            box-shadow: 0 8px 30px rgba(168,87,66,0.3);
+            box-shadow: 0 8px 30px rgba(168,87,66,0.35);
         }
 
         /* ===== SISTEMA INVERTIDO ===== */
